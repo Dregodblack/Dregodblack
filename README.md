@@ -144,7 +144,7 @@ ChatGPT • Gemini • N8N • Copilot <br>
 
 <!--   Links de contatos -->
 ### 🔗 Quer conhecer mais sobre meu trabalho?
-Vamos agendar um bate-papo, basta acessar alguns dos ícones abaixo e entrar em contato
+Basta acessar alguns dos ícones abaixo:
 <div>
    <a href= "https://www.linkedin.com/in/andr%C3%A9-luis-94baa220a/" ><img align="center" alt="icone-Linkedin" height="30" width="50" src="https://img.icons8.com/?size=100&id=xuvGCOXi8Wyg&format=png&color=000000">
    <a href= "mailto:nascimento.andreluis18@gmail.com" ><img align="center" alt="icone-Email" height="30" width="50" src="https://img.icons8.com/?size=100&id=qyRpAggnV0zH&format=png&color=000000">
